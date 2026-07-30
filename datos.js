@@ -38,28 +38,28 @@ tema: "romantico",
             fecha: "19 DE AGOSTO DE 2023",
             titulo: "El día que comenzó todo",
             texto: "En ese momento no imaginaba lo importante que terminarías siendo para mí.",
-            foto: "imagenes/foto1.png"
+            foto: "imagenes/foto1.PNG"
         },
 
         {
             fecha: "7 DE OCTUBRE DE 2023",
             titulo: "Nuestra primera cita",
             texto: "Estaba nervioso, pero después de unos minutos sentí que podía pasar horas hablando contigo.",
-            foto: "imagenes/foto2.png"
+            foto: "imagenes/foto2.PNG"
         },
 
         {
             fecha: "16 DE MARZO DE 2024",
             titulo: "Nuestra primera aventura",
             texto: "Ese día entendí que el lugar importa mucho menos cuando estoy contigo.",
-            foto: "imagenes/foto3.png"
+            foto: "imagenes/foto3.PNG"
         },
 
         {
             fecha: "HOY",
             titulo: "Lo mejor todavía está por venir",
             texto: "Tenemos recuerdos increíbles, pero mi parte favorita es saber que todavía nos quedan muchísimos por crear. ❤️",
-            foto: "imagenes/foto4.png"
+            foto: "imagenes/foto4.PNG"
         }
 
     ]
