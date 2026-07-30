@@ -2,6 +2,7 @@ const datosCliente = {
 
     nombre: "Sofía",
 tema: "romantico",
+fotoPrincipal: "imagenes/principal.PNG",
     mensajePortada:
         "Hay historias que merecen quedarse para siempre ❤️",
 

@@ -82,6 +82,8 @@ controlMusica.addEventListener("click", function () {
 /* =========================
    DATOS DEL CLIENTE
 ========================= */
+document.getElementById("fotoPrincipal").src =
+    datosCliente.fotoPrincipal;
 document.getElementById("nombrePersona").textContent =
     "Para " + datosCliente.nombre + " ❤️";
 document.getElementById("mensajePortada").textContent =
